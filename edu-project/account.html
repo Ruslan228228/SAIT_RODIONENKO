@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Solo Leveling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header__container">
+            <div class="page-header__logo">
+                <img src="img/logo.svg" alt="Solo Leveling" class="page-header__logo-img">
+                <span class="page-header__logo-text">Solo Leveling</span>
+            </div>
+            <button class="page-header__burger" aria-label="Меню">
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+            </button>
+            <nav class="page-header__nav">
+                <ul class="page-header__menu">
+                    <li class="page-header__menu-item">
+                        <a href="index.html" class="page-header__link">Главная</a>
+                    </li>
+                    <li class="page-header__menu-item">
+                        <a href="courses.html" class="page-header__link">Курсы</a>
+                    </li>
+                    <li class="page-header__menu-item page-header__link-auth" style="display: none;">
+                        <a href="registration.html" class="page-header__link">Регистрация</a>
+                    </li>
+                    <li class="page-header__menu-item page-header__link-cabinet">
+                        <a href="account.html" class="page-header__link page-header__link_active">Личный кабинет</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile">
+            <div class="profile__container">
+                <div class="user-profile">
+                    <div class="user-profile__avatar">
+                        <img src="img/avatar-default.svg" alt="Аватар пользователя">
+                    </div>
+                    <div class="user-profile__info">
+                        <h1 class="user-profile__greeting">Загрузка...</h1>
+                        <p class="user-profile__email">Загрузка...</p>
+                    </div>
+                </div>
+
+                <div class="user-courses">
+                    <h2 class="user-courses__title">Избранные курсы</h2>
+                    <div class="user-courses__list" id="favoritesList">
+                        <div style="padding: 40px; text-align: center; color: #666;">
+                            Загрузка...
+                        </div>
+                    </div>
+                </div>
+
+                <button class="main-button main-button_theme_secondary logout-btn" id="logoutBtn">Выйти из аккаунта</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="page-footer__container">
+            <div class="page-footer__credits">
+                <p>&copy; 2024 Solo Leveling. Все права защищены.</p>
+            </div>
+            <div class="page-footer__socials">
+                <a href="#" class="page-footer__social-link">Telegram</a>
+                <a href="#" class="page-footer__social-link">VK</a>
+                <a href="#" class="page-footer__social-link">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Solo Leveling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header__container">
+            <div class="page-header__logo">
+                <img src="img/logo.svg" alt="Solo Leveling" class="page-header__logo-img">
+                <span class="page-header__logo-text">Solo Leveling</span>
+            </div>
+            <button class="page-header__burger" aria-label="Меню">
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+            </button>
+            <nav class="page-header__nav">
+                <ul class="page-header__menu">
+                    <li class="page-header__menu-item">
+                        <a href="index.html" class="page-header__link">Главная</a>
+                    </li>
+                    <li class="page-header__menu-item">
+                        <a href="courses.html" class="page-header__link">Курсы</a>
+                    </li>
+                    <li class="page-header__menu-item page-header__link-auth">
+                        <a href="login.html" class="page-header__link page-header__link_active">Вход</a>
+                    </li>
+                    <li class="page-header__menu-item page-header__link-reg">
+                        <a href="registration.html" class="page-header__link">Регистрация</a>
+                    </li>
+                    <li class="page-header__menu-item page-header__link-cabinet" style="display: none;">
+                        <a href="account.html" class="page-header__link">Личный кабинет</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="auth">
+            <div class="auth__container">
+                <div class="auth-form">
+                    <h1 class="auth-form__title">Вход в аккаунт</h1>
+                    <form id="loginForm" novalidate>
+                        <div class="auth-form__field">
+                            <label for="loginEmail" class="auth-form__label">Email</label>
+                            <input type="email" id="loginEmail" name="loginEmail" class="auth-form__input" required>
+                            <div class="auth-form__error" id="loginEmailError"></div>
+                        </div>
+                        <div class="auth-form__field">
+                            <label for="loginPassword" class="auth-form__label">Пароль</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="loginPassword" name="loginPassword" class="auth-form__input" required>
+                                <button type="button" class="password-toggle" data-target="loginPassword"></button>
+                            </div>
+                            <div class="auth-form__error" id="loginPasswordError"></div>
+                        </div>
+                        <button type="submit" class="main-button main-button_theme_accent main-button_size_large auth-form__submit">Войти</button>
+                    </form>
+                    <p class="auth-form__footer">Нет аккаунта? <a href="registration.html">Зарегистрироваться</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="page-footer__container">
+            <div class="page-footer__credits">
+                <p>&copy; 2024 Solo Leveling. Все права защищены.</p>
+            </div>
+            <div class="page-footer__socials">
+                <a href="#" class="page-footer__social-link">Telegram</a>
+                <a href="#" class="page-footer__social-link">VK</a>
+                <a href="#" class="page-footer__social-link">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

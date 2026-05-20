@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы - Solo Leveling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header__container">
+            <div class="page-header__logo">
+                <img src="img/logo.svg" alt="Solo Leveling" class="page-header__logo-img">
+                <span class="page-header__logo-text">Solo Leveling</span>
+            </div>
+            <button class="page-header__burger" aria-label="Меню">
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+            </button>
+            <nav class="page-header__nav">
+                <ul class="page-header__menu">
+    <li class="page-header__menu-item">
+        <a href="index.html" class="page-header__link">Главная</a>
+    </li>
+    <li class="page-header__menu-item">
+        <a href="courses.html" class="page-header__link">Курсы</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-auth">
+        <a href="login.html" class="page-header__link">Вход</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-reg">
+        <a href="registration.html" class="page-header__link">Регистрация</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-cabinet" style="display: none;">
+        <a href="account.html" class="page-header__link">Личный кабинет</a>
+    </li>
+</ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog">
+            <div class="catalog__container">
+                <h1 class="catalog__title">Курсы</h1>
+                <div class="catalog__grid" id="coursesGrid">
+                    
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-1" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-1.jpg" alt="Frontend-разработчик">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">Frontend-разработчик: Быстрый старт</h2>
+                                <p class="course-card__description">HTML, CSS, JavaScript, React. Длительность: 4 месяца.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-1" 
+                                data-course-title="Frontend-разработчик: Быстрый старт"
+                                data-course-image="img/course-1.jpg">В избранное</button>
+                    </div>
+
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-2" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-2.jpg" alt="UX/UI Дизайнер">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">UX/UI Дизайнер: Проектирование интерфейсов</h2>
+                                <p class="course-card__description">Figma, прототипирование, дизайн-системы. Длительность: 3 месяца.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-2" 
+                                data-course-title="UX/UI Дизайнер: Проектирование интерфейсов"
+                                data-course-image="img/course-2.jpg">В избранное</button>
+                    </div>
+
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-3" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-3.jpg" alt="Fullstack разработчик">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">Fullstack разработчик: Node.js + React</h2>
+                                <p class="course-card__description">JavaScript, Node.js, Express, MongoDB, React. Длительность: 6 месяцев.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-3" 
+                                data-course-title="Fullstack разработчик: Node.js + React"
+                                data-course-image="img/course-3.jpg">В избранное</button>
+                    </div>
+
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-4" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-4.jpg" alt="Python разработчик">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">Python разработчик: С нуля до профи</h2>
+                                <p class="course-card__description">Python, Django, базы данных, API. Длительность: 5 месяцев.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-4" 
+                                data-course-title="Python разработчик: С нуля до профи"
+                                data-course-image="img/course-4.jpg">В избранное</button>
+                    </div>
+
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-5" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-5.svg" alt="Мобильная разработка">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">Мобильная разработка: iOS и Android</h2>
+                                <p class="course-card__description">Swift, Kotlin, React Native. Длительность: 5 месяцев.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-5" 
+                                data-course-title="Мобильная разработка: iOS и Android"
+                                data-course-image="img/course-5.svg">В избранное</button>
+                    </div>
+
+                    <div class="course-card">
+                        <a href="course-page.html?id=course-6" class="course-card__link">
+                            <div class="course-card__image">
+                                <img src="img/course-6.svg" alt="Аналитика данных">
+                            </div>
+                            <div class="course-card__content">
+                                <h2 class="course-card__title">Аналитика данных: От SQL до BI</h2>
+                                <p class="course-card__description">SQL, Python, Tableau, Power BI. Длительность: 4 месяца.</p>
+                            </div>
+                        </a>
+                        <button class="main-button main-button_theme_secondary main-button_size_small favorite-btn" 
+                                data-course-id="course-6" 
+                                data-course-title="Аналитика данных: От SQL до BI"
+                                data-course-image="img/course-6.svg">В избранное</button>
+                    </div>
+
+                </div>
+                <div class="pagination">
+                    <button class="main-button main-button_theme_secondary" id="loadMoreBtn">Показать ещё</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="page-footer__container">
+            <div class="page-footer__credits">
+                <p>&copy; 2024 Solo Leveling. Все права защищены.</p>
+            </div>
+            <div class="page-footer__socials">
+                <a href="#" class="page-footer__social-link">Telegram</a>
+                <a href="#" class="page-footer__social-link">VK</a>
+                <a href="#" class="page-footer__social-link">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend-разработчик - Solo Leveling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header__container">
+            <div class="page-header__logo">
+                <img src="img/logo.svg" alt="Solo Leveling" class="page-header__logo-img">
+                <span class="page-header__logo-text">Solo Leveling</span>
+            </div>
+            <button class="page-header__burger" aria-label="Меню">
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+                <span class="page-header__burger-line"></span>
+            </button>
+            <nav class="page-header__nav">
+                <ul class="page-header__menu">
+    <li class="page-header__menu-item">
+        <a href="index.html" class="page-header__link">Главная</a>
+    </li>
+    <li class="page-header__menu-item">
+        <a href="courses.html" class="page-header__link">Курсы</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-auth">
+        <a href="login.html" class="page-header__link">Вход</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-reg">
+        <a href="registration.html" class="page-header__link">Регистрация</a>
+    </li>
+    <li class="page-header__menu-item page-header__link-cabinet" style="display: none;">
+        <a href="account.html" class="page-header__link">Личный кабинет</a>
+    </li>
+</ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="course-page">
+            <div class="course-page__container">
+                <div class="course-page__back">
+                    <a href="courses.html" class="course-page__back-link">← Назад к курсам</a>
+                </div>
+
+                <div class="course-page__header">
+                    <img src="img/course-1.jpg" alt="Frontend-разработчик" class="course-page__image">
+                    <h1 class="course-page__title">Frontend-разработчик: Быстрый старт</h1>
+                </div>
+
+                <div class="course-page__info">
+                    <div class="course-page__duration">
+                        <span class="course-page__label">Длительность</span>
+                        <span class="course-page__value">4 месяца</span>
+                    </div>
+                    <div class="course-page__level">
+                        <span class="course-page__label">Уровень</span>
+                        <span class="course-page__value">Начинающий</span>
+                    </div>
+                    <div class="course-page__lessons">
+                        <span class="course-page__label">Уроков</span>
+                        <span class="course-page__value">20 уроков</span>
+                    </div>
+                </div>
+
+                <!-- Контейнер для отображения выбранного урока -->
+                <div id="lessonContainer" style="display: none;">
+                    <div class="lesson-container">
+                        <div class="lesson-container__header">
+                            <button class="lesson-container__back" id="backToProgramBtn">← Назад к программе</button>
+                            <div class="lesson-container__nav">
+                                <button class="lesson-container__prev" id="prevLessonBtn" disabled>← Предыдущий</button>
+                                <button class="lesson-container__next" id="nextLessonBtn">Следующий →</button>
+                            </div>
+                        </div>
+                        <div class="lesson-container__content" id="lessonContent">
+                            <!-- Сюда грузится урок -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Программа курса (изначально видна) -->
+                <div id="programContainer">
+                    <div class="course-page__program">
+                        <h2>Программа курса</h2>
+                        
+                        <div class="course-module">
+                            <h3 class="course-module__title">Модуль 1: Основы HTML</h3>
+                            <div class="course-lessons">
+                                <div class="course-lesson" data-lesson="1">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">1</span>
+                                        <span class="course-lesson__title">Введение в HTML. Структура документа</span>
+                                        <span class="course-lesson__duration">15 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="2">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">2</span>
+                                        <span class="course-lesson__title">Теги и атрибуты. Списки и таблицы</span>
+                                        <span class="course-lesson__duration">20 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="3">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">3</span>
+                                        <span class="course-lesson__title">Формы и валидация</span>
+                                        <span class="course-lesson__duration">18 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="4">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">4</span>
+                                        <span class="course-lesson__title">Семантическая верстка. SEO</span>
+                                        <span class="course-lesson__duration">22 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="course-module">
+                            <h3 class="course-module__title">Модуль 2: CSS - Стилизация</h3>
+                            <div class="course-lessons">
+                                <div class="course-lesson" data-lesson="5">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">5</span>
+                                        <span class="course-lesson__title">Селекторы и цвета. Единицы измерения</span>
+                                        <span class="course-lesson__duration">20 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="6">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">6</span>
+                                        <span class="course-lesson__title">Flexbox. Верстка на флексах</span>
+                                        <span class="course-lesson__duration">25 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="7">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">7</span>
+                                        <span class="course-lesson__title">Grid CSS. Двумерная сетка</span>
+                                        <span class="course-lesson__duration">25 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="8">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">8</span>
+                                        <span class="course-lesson__title">Адаптивный дизайн. Медиа-запросы</span>
+                                        <span class="course-lesson__duration">20 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="course-module">
+                            <h3 class="course-module__title">Модуль 3: JavaScript</h3>
+                            <div class="course-lessons">
+                                <div class="course-lesson" data-lesson="9">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">9</span>
+                                        <span class="course-lesson__title">Переменные, типы данных, операторы</span>
+                                        <span class="course-lesson__duration">25 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                                <div class="course-lesson" data-lesson="10">
+                                    <div class="course-lesson__info">
+                                        <span class="course-lesson__number">10</span>
+                                        <span class="course-lesson__title">Условные операторы и циклы</span>
+                                        <span class="course-lesson__duration">20 мин</span>
+                                    </div>
+                                    <button class="course-lesson__watch">Открыть</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="page-footer__container">
+            <div class="page-footer__credits">
+                <p>&copy; 2024 Solo Leveling. Все права защищены.</p>
+            </div>
+            <div class="page-footer__socials">
+                <a href="#" class="page-footer__social-link">Telegram</a>
+                <a href="#" class="page-footer__social-link">VK</a>
+                <a href="#" class="page-footer__social-link">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
